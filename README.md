@@ -1,4 +1,4 @@
-# Exploring Subnetwork Interactions in Heterogeneous Brain Network via Prior-Informed Graph Learning (KDBrain)
+# Exploring Subnetwork Interactions in Heterogeneous Brain Network via Prior-Informed Graph Learning (KD-Brain)
 
 This repository contains the official implementation of **KD-Brain**, a prior-informed graph learning framework for modeling subnetwork interactions in heterogeneous brain networks from fMRI data.
 

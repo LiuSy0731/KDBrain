@@ -30,11 +30,5 @@ The framework consists of three key components:
 
 ## Contact
 
-The paper is currently under peer review.  
-After the review process is completed, we will release:
-
-- Full source code
-- Detailed documentation
-- Contact information
-
+The paper has been accepted by MICCAI 2026.
 Thank you for your interest in our work.
